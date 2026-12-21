@@ -1,0 +1,5 @@
+project_id = "orient-tech-usa"
+
+[functions.inquiries]
+# The server token is checked inside the function, before reading any request data.
+verify_jwt = false
