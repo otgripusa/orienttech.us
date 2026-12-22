@@ -5,6 +5,7 @@ import { useState, type KeyboardEvent } from "react";
 import { PartnerButton } from "../components/partnership";
 import { Icon } from "../components/material-symbol";
 import { company } from "../company";
+import { homeImages } from "./images";
 
 const panels = [
   {
@@ -163,8 +164,8 @@ export function Platforms() {
             </div>
             <div className="w-full md:aspect-video rounded-xs overflow-hidden relative">
               <Image
-                src="/images/image_8.png"
-                alt="Automotive tires"
+                src={homeImages.wheel.src}
+                alt={homeImages.wheel.alt}
                 fill
                 sizes="(min-width: 1280px) 627px, (min-width: 1024px) 52vw, 100vw"
                 className="object-cover opacity-80"

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "../components/material-symbol";
 import { PartnerButton } from "../components/partnership";
+import { homeImages } from "./images";
 
 const stages = [
   [
@@ -54,8 +55,8 @@ export function Expansion() {
             <figure className="border border-dark-outline-variant rounded-sm overflow-hidden">
               <div className="relative aspect-video overflow-hidden">
                 <Image
-                  src="/images/image_7.png"
-                  alt="Trucks on the interstate approaching the Atlanta, Georgia skyline"
+                  src={homeImages.atlanta.src}
+                  alt={homeImages.atlanta.alt}
                   fill
                   sizes="(min-width: 1280px) 576px, (min-width: 1024px) 46vw, 100vw"
                   className="object-cover"

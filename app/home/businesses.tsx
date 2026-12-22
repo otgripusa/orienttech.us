@@ -1,5 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Icon } from "../components/material-symbol";
+import { homeImages } from "./images";
 
 const verticals = [
   {
@@ -7,16 +9,14 @@ const verticals = [
     status: "Intl & Planned US",
     title: "Passenger & Commercial Tires",
     copy: "Passenger vehicles, SUVs, commercial vehicles, trucks, and buses.",
-    src: "/images/image_5.png",
-    alt: "Passenger and commercial vehicle tires in distribution warehouse",
+    ...homeImages.tires,
   },
   {
     id: "batteries",
     status: "Intl & Planned US",
     title: "Automotive Batteries",
     copy: "Automotive power solutions for individual and commercial transportation.",
-    src: "/images/image_6.png",
-    alt: "Commercial automotive batteries and lubricants inventory",
+    ...homeImages.batteries,
   },
   {
     id: "lubricants",
@@ -37,16 +37,14 @@ const verticals = [
     status: "Established ME / US Plan",
     title: "Warehousing & Industrial Storage",
     copy: "Racking, shelving, inventory infrastructure, and industrial storage solutions.",
-    src: "/images/image_4.png",
-    alt: "Industrial racking and warehouse storage infrastructure",
+    ...homeImages.storage,
   },
   {
     id: "automotive-services",
     status: "Established Qatar",
     title: "Automotive Services",
     copy: "Tire installation, battery replacement, maintenance, and mobile garage expertise.",
-    src: "/images/image_3.png",
-    alt: "Mobile garage and automotive service operations",
+    ...homeImages.mobileGarage,
   },
   {
     id: "wholesale-distribution",
@@ -75,8 +73,11 @@ export function Businesses() {
           </div>
           <div className="lg:col-span-5">
             <p className="text-body-md text-light-on-surface-variant">
-              Our US plans focus on wholesale tires, batteries, lubricants and spare parts for dealers
-              and fleets. Our service stations and mobile garages operate in Qatar.
+              We plan to supply US dealers and fleets with tires, batteries, lubricants and spare parts.{" "}
+              <Link href="/contact#contact-form" className="text-light-primary underline underline-offset-4">
+                Ask our Atlanta team about wholesale purchasing
+              </Link>{" "}
+              for your area. Our service stations and mobile garages operate in Qatar.
             </p>
           </div>
         </div>

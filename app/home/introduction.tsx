@@ -2,14 +2,15 @@ import Image from "next/image";
 import { company } from "../company";
 import { Icon } from "../components/material-symbol";
 import { Branches } from "../components/branches";
+import { homeImages } from "./images";
 
 export function Hero() {
   return (
     <section className="relative bg-deep-navy text-dark-on-surface overflow-hidden">
       <div className="absolute inset-0">
         <Image
-          src="/images/image_1.png"
-          alt="International maritime container terminal and commercial freight highway corridor at dawn"
+          src={homeImages.port.src}
+          alt={homeImages.port.alt}
           fill
           sizes="100vw"
           preload
@@ -38,12 +39,12 @@ export function Hero() {
 
         <div className="hero-copy max-w-3xl flex flex-col gap-5 md:gap-6 my-auto">
           <h1 className="font-headline font-bold md:text-display-xl text-white text-balance">
-            From Qatar to America.
-            <br />A Legacy in Motion.
+            Automotive Wholesale Partnerships in Atlanta
           </h1>
           <p className="md:text-body-lg text-dark-on-surface-variant max-w-2xl text-pretty">
-            From Atlanta, Georgia, Orient Tech USA is building a wholesale network for tires, automotive
-            batteries and lubricants. We bring over 15 years of industry experience to the US market.
+            Orient Tech USA is building a US supply network for tires, automotive batteries and
+            lubricants. Our Atlanta, Georgia team welcomes inquiries from dealers, fleet operators
+            and manufacturers.
           </p>
           <div className="action-pair flex flex-wrap items-center gap-4 pt-2">
             <a href="#journey" className="button accent relative px-8 py-3.5">
@@ -92,12 +93,12 @@ export function Credibility() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-8">
           <div className="lg:col-span-7">
             <p className="eyebrow mb-2">Verified Corporate Footprint</p>
-            <h2 className="headline text-balance">Experience That Travels Beyond Borders.</h2>
+            <h2 className="headline text-balance">From Qatar to America. A Legacy in Motion.</h2>
           </div>
           <div className="lg:col-span-5">
             <p className="text-body-md text-light-on-surface-variant text-pretty">
-              Built over 15+ years of automotive trading, distribution, retail, and service operations in the
-              Middle East—now establishing our American corporate base in Atlanta, Georgia.
+              Our Atlanta team draws on more than 15 years of experience in automotive distribution,
+              retail and vehicle service in the Middle East.
             </p>
           </div>
         </div>
@@ -168,8 +169,8 @@ export function Heritage() {
             <figure className="sm:col-span-2 panel overflow-hidden">
               <div className="relative aspect-video overflow-hidden">
                 <Image
-                  src="/images/image_2.png"
-                  alt="Orient Tech automotive tire and battery service station bay in Doha, Qatar"
+                  src={homeImages.workshop.src}
+                  alt={homeImages.workshop.alt}
                   fill
                   sizes="(min-width: 1280px) 677px, (min-width: 1024px) 55vw, 100vw"
                   className="object-cover"
@@ -185,8 +186,8 @@ export function Heritage() {
             <figure className="panel overflow-hidden">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/images/image_3.png"
-                  alt="Mobile garage fleet service vehicle supporting commercial customers"
+                  src={homeImages.mobileGarage.src}
+                  alt={homeImages.mobileGarage.alt}
                   fill
                   sizes="(min-width: 1280px) 326px, (min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover"
@@ -199,8 +200,8 @@ export function Heritage() {
             <figure className="panel overflow-hidden">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/images/image_4.png"
-                  alt="Industrial racking and warehousing storage systems"
+                  src={homeImages.storage.src}
+                  alt={homeImages.storage.alt}
                   fill
                   sizes="(min-width: 1280px) 326px, (min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover"

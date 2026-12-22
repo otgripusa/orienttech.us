@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { company } from "./company";
-import { pages, siteOrigin } from "./site";
+import { contactTrail, pages, siteOrigin } from "./site";
 
 type Page = keyof typeof pages;
 
@@ -23,7 +23,8 @@ const organization = {
   url: pages.home.url,
   logo: `${siteOrigin}${company.logo}`,
   image: `${siteOrigin}${company.logo}`,
-  description: pages.home.description,
+  description:
+    "Orient Tech USA is developing a wholesale network for tires, automotive batteries and lubricants from its US base in Atlanta, Georgia.",
   email: company.email,
   telephone: company.phone,
   address: {
@@ -54,6 +55,18 @@ export function StructuredData({ page }: { page: Page }) {
     inLanguage: "en-US",
     publisher,
   };
+  const breadcrumb =
+    page === "contact"
+      ? {
+          "@type": "BreadcrumbList",
+          itemListElement: contactTrail.map(({ name, url }, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name,
+            item: url,
+          })),
+        }
+      : undefined;
   const webPage = {
     "@type": page === "contact" ? "ContactPage" : "WebPage",
     "@id": `${url}#webpage`,
@@ -62,6 +75,7 @@ export function StructuredData({ page }: { page: Page }) {
     description,
     inLanguage: "en-US",
     isPartOf: { "@id": website["@id"] },
+    breadcrumb,
     mainEntity: publisher,
   };
   const data = { "@context": "https://schema.org", "@graph": [organization, website, webPage] };

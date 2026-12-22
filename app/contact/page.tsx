@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { pageMetadata, StructuredData } from "../seo";
+import { contactTrail } from "../site";
 import { Branches } from "../components/branches";
 import { SectionMotion } from "../components/section-motion";
 import { ContactForm } from "./contact-form";
@@ -13,11 +14,26 @@ export default function ContactPage() {
       <section className="bg-deep-navy text-dark-on-surface py-section-md border-b border-dark-outline-variant">
         <div className="wrap">
           <div className="hero-copy max-w-3xl flex flex-col gap-4">
-            <span className="eyebrow text-dark-tertiary">Corporate Inquiries &amp; Business Development</span>
+            <nav aria-label="Breadcrumb" className="text-label-md text-dark-tertiary">
+              <ol className="flex gap-2 max-md:justify-center">
+                <li>
+                  <Link href="/" className="underline underline-offset-4 hover:text-white">
+                    {contactTrail[0].name}
+                  </Link>
+                </li>
+                <li aria-current="page">
+                  <span aria-hidden="true" className="mr-2">/</span>
+                  {contactTrail[1].name}
+                </li>
+              </ol>
+            </nav>
             <h1 className="display text-white text-balance">Contact Orient Tech USA in Atlanta</h1>
             <p className="md:text-body-lg text-dark-on-surface-variant text-pretty">
-              Talk to our Atlanta, Georgia team about wholesale tires, batteries and lubricants, fleet
-              purchasing, or becoming a partner in our{" "}
+              Contact our Atlanta, Georgia team about{" "}
+              <Link href="/#verticals" className="underline underline-offset-4 hover:text-white">
+                wholesale tires, batteries and lubricants
+              </Link>{" "}
+              or ask about dealer, fleet and supplier partnerships in our planned{" "}
               <Link href="/#us-expansion" className="underline underline-offset-4 hover:text-white">
                 US distribution network
               </Link>.

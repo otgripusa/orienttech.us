@@ -4,6 +4,7 @@ import { Icon } from "../components/material-symbol";
 import { PartnerButton } from "../components/partnership";
 import { pathways } from "../inquiries";
 import { company } from "../company";
+import { homeImages } from "./images";
 
 export function Partnerships() {
   return (
@@ -112,8 +113,8 @@ export function CallToAction() {
     <section className="relative bg-deep-navy text-dark-on-surface py-section-lg overflow-hidden">
       <div className="absolute inset-0">
         <Image
-          src="/images/image_7.png"
-          alt="American commercial transportation corridor"
+          src={homeImages.atlanta.src}
+          alt=""
           fill
           sizes="100vw"
           className="object-cover opacity-25"
