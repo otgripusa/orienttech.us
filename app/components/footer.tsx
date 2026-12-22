@@ -58,23 +58,15 @@ export function Footer() {
           ))}
           <div className="lg:col-span-3 flex flex-col gap-2">
             <h2 className="text-label-md text-white uppercase tracking-wider">
-              Explore Our International Businesses
+              Our Qatar Operations
             </h2>
             <a
-              href="https://orienttech.com.qa/"
+              href={company.qatarUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-dark-primary"
             >
               Orient Tech Qatar <Icon name="arrow_outward" className="text-body-md" />
-            </a>
-            <a
-              href="https://otgrip.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-dark-primary"
-            >
-              OTGRIP Automotive <Icon name="arrow_outward" className="text-body-md" />
             </a>
             <div className="pt-2">
               Middle East HQ: Salwa Road, Doha, Qatar

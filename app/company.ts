@@ -2,6 +2,7 @@ export const company = {
   name: "Orient Tech USA",
   legalName: "Orient Tech USA, Inc.",
   logo: "/images/logo.png",
+  qatarUrl: "https://orienttech.com.qa/",
   city: "Atlanta",
   state: "Georgia",
   region: "GA",

@@ -18,7 +18,7 @@ export function SectionMotion() {
           const target = entry.target as HTMLElement;
           target.style.setProperty("--step-delay", `${delay}ms`);
           target.classList.add("reveal-step");
-          delay = Math.min(delay + 55, 165);
+          delay = Math.min(delay + 90, 270);
         }
       },
       { rootMargin: "0px 0px 20px" },

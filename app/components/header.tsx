@@ -1,6 +1,7 @@
 "use client";
 
 import { CompanyLogo } from "./company-logo";
+import { company } from "../company";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
@@ -32,7 +33,7 @@ const links = [
   { label: "US Expansion", href: "/#us-expansion" },
   { label: "Our Platforms", href: "/#platforms" },
   { label: "Partnerships", href: "/#partnerships" },
-  { label: "News & Insights", href: "/#newsroom" },
+  { label: "News", href: "/#newsroom" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -61,7 +62,7 @@ export function Header() {
         if (!event.currentTarget.contains(event.relatedTarget)) closeMenus();
       }}
     >
-      <div className="wrap flex h-(--header-height) items-center justify-between gap-4">
+      <div className="wrap flex h-(--header-height) items-center justify-between gap-3 xl:px-6">
         <Link href="/#top" className="flex items-center gap-2 shrink-0" onClick={closeMenus}>
           <CompanyLogo eager />
           <div className="flex flex-col">
@@ -74,7 +75,7 @@ export function Header() {
 
         <nav
           aria-label="Primary corporate navigation"
-          className={`hidden xl:flex items-center ${contact ? "gap-6 text-label-lg" : "gap-4 text-label-md whitespace-nowrap"}`}
+          className="hidden xl:flex items-center gap-4 text-sm font-semibold tracking-tight whitespace-nowrap"
         >
           {links.map(({ label, href, menu }) =>
             menu && !contact ? (
@@ -130,12 +131,12 @@ export function Header() {
 
         <div className="flex items-center gap-4 shrink-0">
           <a
-            href="https://otgrip.com/"
+            href={company.qatarUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`hidden md:inline-flex items-center gap-1 text-light-primary hover:text-deep-navy ${contact ? "text-label-lg" : "text-label-md"}`}
+            className="hidden md:inline-flex items-center gap-1 text-qatar hover:text-deep-navy text-sm font-semibold"
           >
-            Visit OTGRIP <Icon name="arrow_outward" className={contact ? "text-title-md" : "text-body-md"} />
+            Qatar Site <Icon name="arrow_outward" className="text-title-md" />
           </a>
           {contact ? (
             <a
@@ -188,12 +189,12 @@ export function Header() {
             <PartnerButton className="button accent">Partner With Us</PartnerButton>
           )}
           <a
-            href="https://otgrip.com/"
+            href={company.qatarUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="button outline-button border-dark-outline-variant"
           >
-            Visit OTGRIP ↗
+            Visit Orient Tech Qatar ↗
           </a>
         </div>
       </nav>

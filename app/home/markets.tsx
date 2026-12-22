@@ -19,8 +19,6 @@ const marketData = {
       "• OTGRIP digital commerce & B2B portal development",
     ],
     contact: `${company.email} • ${company.phoneDisplay}`,
-    link: "https://otgrip.com/",
-    linkLabel: "Explore OTGRIP.com",
   },
 
   qatar: {
@@ -37,8 +35,6 @@ const marketData = {
       "• Industrial racking, shelving & storage systems",
     ],
     contact: "info@orienttech.com.qa • +974 4451 2900",
-    link: "https://orienttech.com.qa/",
-    linkLabel: "Visit Orient Tech Qatar",
   },
 
   bahrain: {
@@ -55,8 +51,6 @@ const marketData = {
       "• Cross-border Gulf sourcing coordination",
     ],
     contact: "info@orienttech.com.qa • +974 3129 4190",
-    link: "https://orienttech.com.qa/",
-    linkLabel: "Explore Regional Operations",
   },
 };
 
@@ -172,12 +166,12 @@ export function Markets() {
                 <h4 className="text-label-md uppercase tracking-wider">Regional Contact</h4>
                 <div className="font-mono text-mono-sm text-light-on-surface-variant">{market.contact}</div>
                 <a
-                  href={market.link}
+                  href={company.qatarUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center md:justify-start gap-1 text-label-lg text-light-primary mt-1 hover:text-deep-navy"
                 >
-                  {market.linkLabel}
+                  Visit Orient Tech Qatar
                   <Icon name="arrow_outward" className="text-title-md" />
                 </a>
               </div>

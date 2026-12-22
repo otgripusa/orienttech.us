@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { company } from "../company";
 import { Icon } from "../components/material-symbol";
 import { Branches } from "../components/branches";
 
@@ -152,7 +153,7 @@ export function Heritage() {
                 <span>Discover Our Corporate History</span>
               </a>
               <a
-                href="https://orienttech.com.qa/"
+                href={company.qatarUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="button gap-1 bg-white border border-light-outline-variant hover:bg-light-surface-container"

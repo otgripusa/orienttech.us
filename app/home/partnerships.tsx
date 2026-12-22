@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Icon } from "../components/material-symbol";
 import { PartnerButton } from "../components/partnership";
 import { pathways } from "../inquiries";
+import { company } from "../company";
 
 export function Partnerships() {
   return (
@@ -127,12 +128,12 @@ export function CallToAction() {
         <div className="action-pair flex flex-wrap items-center justify-center gap-4">
           <PartnerButton className="button accent px-8 py-3.5">Partner With Us</PartnerButton>
           <a
-            href="https://otgrip.com/"
+            href={company.qatarUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="button outline-button gap-1 px-8 py-3.5"
           >
-            <span>Explore OTGRIP</span>
+            <span>Explore Orient Tech Qatar</span>
             <Icon name="arrow_outward" className="text-title-md" />
           </a>
         </div>

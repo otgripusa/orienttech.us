@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, type KeyboardEvent } from "react";
 import { PartnerButton } from "../components/partnership";
 import { Icon } from "../components/material-symbol";
+import { company } from "../company";
 
 const panels = [
   {
@@ -23,10 +24,10 @@ const panels = [
   },
   {
     id: "b2c",
-    heading: "B2C E-Commerce (Within OTGRIP)",
+    heading: "Online Shopping for US Drivers",
     status: "Coming Soon",
-    copy: "The direct-to-driver consumer shopping experience built inside OTGRIP—making tire, battery, and lubricant selection transparent and straightforward.",
-    action: "Discover Consumer Commerce",
+    copy: "Our planned US storefront will help drivers find tires, batteries and lubricants that fit their vehicles. Explore our current product range in Qatar.",
+    action: "Explore Orient Tech Qatar",
     label: "Planned Consumer Capabilities",
     items: [
       "Vehicle-based product discovery",
@@ -52,14 +53,14 @@ const panels = [
   },
 ];
 const tabs = [
-  ["otgrip", "01. OTGRIP Automotive"],
+  ["qatar", "01. Orient Tech Qatar"],
   ["b2b", "02. B2B Wholesale Portal"],
   ["b2c", "03. B2C E-Commerce"],
   ["marketplace", "04. Automotive Marketplace"],
 ];
 
 export function Platforms() {
-  const [active, setActive] = useState("otgrip");
+  const [active, setActive] = useState("qatar");
 
   function navigateTabs(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     let next: number;
@@ -91,8 +92,8 @@ export function Platforms() {
           <p className="eyebrow mb-2">08 // Integrated Commerce Architecture</p>
           <h2 className="display text-balance mb-4">Building the Future of Automotive Commerce.</h2>
           <p className="text-body-lg text-light-on-surface-variant text-pretty">
-            Connecting manufacturers, distributors, businesses, and consumers through one integrated
-            automotive commerce ecosystem—anchored by OTGRIP Automotive under Orient Tech USA, Inc.
+            Explore our automotive business in Qatar and the online purchasing tools we’re developing
+            for dealers, fleets and drivers in the United States.
           </p>
         </div>
 
@@ -120,10 +121,10 @@ export function Platforms() {
 
         <div
           role="tabpanel"
-          id="panel-otgrip"
-          aria-labelledby="tab-otgrip"
+          id="panel-qatar"
+          aria-labelledby="tab-qatar"
           tabIndex={0}
-          hidden={active !== "otgrip"}
+          hidden={active !== "qatar"}
           className="enter grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
         >
           <div className="lg:col-span-5 flex flex-col gap-4">
@@ -132,26 +133,23 @@ export function Platforms() {
                 role="status"
                 className="inline-flex items-center px-2.5 py-1 bg-light-tertiary-container text-light-on-tertiary-container rounded-xs text-label-sm uppercase"
               >
-                <span>Coming Soon</span>
+                <span>Established</span>
               </span>
-              <span className="font-mono text-mono-sm text-light-on-surface-variant">FLAGSHIP US BRAND</span>
+              <span className="font-mono text-mono-sm text-light-on-surface-variant">DOHA, QATAR</span>
             </div>
-            <h3 className="font-headline text-headline-lg">OTGRIP Automotive</h3>
-            <p className="font-mono text-mono-sm text-crimson tracking-wider uppercase">
-              &#34;GRIP THE ROAD, TRUST THE DRIVE.&#34;
-            </p>
+            <h3 className="font-headline text-headline-lg">Orient Tech Qatar</h3>
             <p className="text-body-md text-light-on-surface-variant">
-              The flagship American automotive e-commerce brand of Orient Tech USA, bringing tires, batteries,
-              lubricants, and automotive products directly to US drivers and commercial buyers.
+              Find tires, batteries and lubricants, explore mobile car repair, and locate our service
+              stations in Salwa, Duhail, Al Rayyan and Al Waab.
             </p>
             <div className="pt-2">
               <a
-                href="https://otgrip.com/"
+                href={company.qatarUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="button primary"
+                className="button bg-qatar text-white hover:bg-deep-navy"
               >
-                <span>Explore OTGRIP</span>
+                <span>Visit Orient Tech Qatar</span>
                 <Icon name="arrow_outward" className="text-title-md" />
               </a>
             </div>
@@ -159,14 +157,14 @@ export function Platforms() {
           <div className="min-w-0 lg:col-span-7 bg-deep-navy border border-deep-navy rounded-sm p-4 md:p-6">
             <div className="flex flex-wrap gap-2 items-center justify-center md:justify-between border-b border-dark-outline-variant pb-2 mb-4">
               <span className="font-mono text-mono-sm text-dark-on-surface-variant">
-                OTGRIP.COM // INTERFACE PREVIEW
+                ORIENT TECH QATAR
               </span>
-              <span className="font-mono text-mono-sm text-dark-tertiary">ORIENT TECH USA SUBSIDIARY</span>
+              <span className="font-mono text-mono-sm text-dark-tertiary">MIDDLE EAST OPERATIONS</span>
             </div>
             <div className="w-full md:aspect-video rounded-xs overflow-hidden relative">
               <Image
                 src="/images/image_8.png"
-                alt="OTGRIP Automotive performance tire studio preview"
+                alt="Automotive tires"
                 fill
                 sizes="(min-width: 1280px) 627px, (min-width: 1024px) 52vw, 100vw"
                 className="object-cover opacity-80"
@@ -174,10 +172,10 @@ export function Platforms() {
               <div className="relative min-h-56 md:min-h-0 md:absolute md:inset-0 bg-linear-to-t from-deep-navy via-deep-navy/50 md:via-transparent to-transparent flex items-end justify-center md:justify-start p-3 sm:p-6">
                 <div className="text-balance">
                   <div className="font-headline text-headline-md text-white">
-                    GRIP THE ROAD, TRUST THE DRIVE.
+                    Automotive Services in Qatar
                   </div>
                   <div className="text-body-sm text-dark-on-surface-variant">
-                    Tires • Automotive Batteries • Lubricants • Direct US Fulfillment
+                    Tires • Automotive Batteries • Lubricants • Mobile Garage
                   </div>
                 </div>
               </div>
@@ -216,7 +214,7 @@ export function Platforms() {
                   </PartnerButton>
                 ) : (
                   <a
-                    href="https://otgrip.com/"
+                    href={company.qatarUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="button primary"
